@@ -18,7 +18,7 @@
   <body>
     <h1>Privacy Policy</h1>
 
-    <p><strong>Last updated:</strong> 30 November 2026</p>
+    <p><strong>Last updated:</strong> 6 December 2026</p>
 
     <h2>1. About this policy</h2>
     <p>This Privacy Policy describes how Danny Wright, trading as Decide Wright (ABN 86 320 187 573) ("Decide Wright", "we", "us", "our"),
@@ -26,7 +26,7 @@
   Manager") &mdash; a private application built and operated for TuffRock Pty Ltd ("TuffRock") to manage their inventory and manufacturing
   operations.</p>
     <p>This policy also covers the TuffRock Orchestrator (the "Orchestrator"), a second private application we operate for TuffRock: its
-  register of product information, prices and specifications. Sections 3, 4 and 5 describe the Factory Manager. Section 9 sets out the same
+  register of product information, prices and specifications, and its management of sponsorship requests and sponsored parties. Sections 3, 4 and 5 describe the Factory Manager. Section 9 sets out the same
   matters for the Orchestrator. The other sections apply to both.</p>
     <p>Decide Wright is the operator of the Factory Manager. TuffRock is the customer for whom the Factory Manager is operated, and is the
   controller of the QuickBooks Online and manufacturing data the Factory Manager processes.</p>
@@ -109,8 +109,19 @@
   user changed what, and when.</li>
       <li><strong>QuickBooks Online records.</strong> Under TuffRock's authorisation the Orchestrator reads product and service items, tax
   codes, and the company's name and country. From an item it uses the name, SKU, descriptions, price, tax code and active status. It updates
-  an item's name, description, price and tax treatment, and only when a TuffRock administrator approves the change. It does not read or
-  store customers, suppliers, invoices, payments, payroll or bank records.</li>
+  an item's name, description, price and tax treatment, and only when a TuffRock administrator approves the change. For sponsored parties
+  only, it reads the linked customer's name, the sponsorship fields on the customer record, and that customer's invoices and their lines,
+  to show what is left of a sponsorship allowance, and it updates those sponsorship fields when a TuffRock administrator approves the change.
+  It does not store invoices, and it does not read or store suppliers, payments, payroll or bank records.</li>
+      <li><strong>Sponsorship requests.</strong> People apply to TuffRock for sponsorship through TuffRock's Jotform forms. Some applicants are
+  children, and the personal form also gives a parent or guardian's details. While an application is open, the Orchestrator reads it from
+  Jotform when it is needed. Once TuffRock has decided it, the Orchestrator keeps a copy of its answers, because TuffRock removes older
+  applications from Jotform; their saved copies, with any uploaded files, are kept in TuffRock's Sponsorship SharePoint site. A decided application's answers are kept for seven years from the end of the sponsorship year in which it was decided. It also keeps
+  the application's reference number, the stage it has reached, and what
+  TuffRock staff record about it: the decision, what was granted, vouchers and their codes, and notes. For each new application it sends an
+  acknowledgement email from TuffRock's sponsorship address to the applicant (and the parent or guardian, if given), adds a reminder naming the
+  application to TuffRock's sponsorship calendar, and adds a row holding the application's details, and a folder, in TuffRock's Sponsorship
+  SharePoint site, where TuffRock keeps its sponsorship records.</li>
       <li><strong>Product data.</strong> Product information, prices, barcodes and packaging details entered by TuffRock staff, and the
   price lists TuffRock prepares for its trade customers, which name the customer's business.</li>
     </ul>
@@ -119,8 +130,11 @@
     <ul>
       <li><strong>Railway</strong> (Railway Corp, USA) — application and PostgreSQL hosting, in the United States.</li>
       <li><strong>Intuit</strong> (Intuit Inc., USA) — QuickBooks Online, as described in section 9.1.</li>
-      <li><strong>Microsoft</strong> (Microsoft Corporation, USA) — staff sign-in through Microsoft Entra ID. No QuickBooks data is sent to
-  Microsoft.</li>
+      <li><strong>Jotform</strong> (Jotform Inc., USA) — TuffRock's sponsorship application forms, read as described in section 9.1.</li>
+      <li><strong>Google</strong> (Google LLC, USA) — TuffRock's Google Workspace, used to send acknowledgement emails and add calendar
+  reminders, as described in section 9.1.</li>
+      <li><strong>Microsoft</strong> (Microsoft Corporation, USA) — staff sign-in through Microsoft Entra ID, and TuffRock's Sponsorship
+  SharePoint site, as described in section 9.1. No QuickBooks data is sent to Microsoft.</li>
       <li><strong>GitHub</strong> (GitHub Inc., USA) — source-code hosting. Production data is not stored in GitHub.</li>
     </ul>
     <p>The Orchestrator does not use Sentry.</p>
@@ -129,6 +143,7 @@
     <ul>
       <li>TLS in transit for all connections to the Orchestrator.</li>
       <li>QuickBooks access and refresh tokens are encrypted with AES-256-GCM before they are stored.</li>
+      <li>The keys for Jotform, Google and Microsoft are held only in the hosting service's encrypted settings.</li>
       <li>No passwords are held.</li>
       <li>Access is by role (administrator or viewer), and saved changes are kept in a change history.</li>
     </ul>
